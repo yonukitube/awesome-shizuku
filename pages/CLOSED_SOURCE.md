@@ -136,6 +136,7 @@ This sublist only contains applications that are closed-source.
 ### Terminals
 
 * [ShizuShell](https://play.google.com/store/apps/details?id=com.noxinfinity.shell) - ADB shell using Shizuku `Proprietary`
+* [ShizuShell](https://play.google.com/store/apps/details?id=com.noxinfinity.shell) - ADB shell using Shizuku `Proprietary`
 
 
 > [!NOTE]
