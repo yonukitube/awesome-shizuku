@@ -107,6 +107,7 @@ This sublist only contains applications that are closed-source.
 
 * [Netmonitor](https://play.google.com/store/apps/details?id=com.parizene.netmonitor) `Ads` `IAP` 💰 - Monitor cellular (2G/3G/4G/5G) and WiFi networks: signal strength, cell tower info and network diagnostics `Proprietary`
 * [NetWall](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) `IAP` 💰 - Another app firewall that doesn't depend on a local VPN or root `Proprietary`
+* [NetWall](https://play.google.com/store/apps/details?id=com.ysy.app.firewall) `IAP` 💰 - Another app firewall that doesn't depend on a local VPN or root `Proprietary`
 
 ### Power management
 
